@@ -63,13 +63,13 @@ footer {
 /* CONTACT */
 .blk-contact {
     text-align: center;
-    background-color: #243B53;
+    background-color: #f2f2f2;
     border-radius: 12px;
     padding: 30px 20px;
     margin: 30px auto;
     max-width: 600px;
 }
-.blk-contact a { color: #D6A85F; font-weight: bold; }   /* your brand color */
+.blk-contact a { color: #2b5d8c; font-weight: bold; }   /* your brand color */
 
 /* BANNER */
 .blk-banner {
