@@ -59,3 +59,14 @@ footer {
     color: #777777;
     margin-top: 40px;
 }
+
+/* CONTACT */
+.blk-contact {
+    text-align: center;
+    background-color: #243B53;
+    border-radius: 12px;
+    padding: 30px 20px;
+    margin: 30px auto;
+    max-width: 600px;
+}
+.blk-contact a { color: #243B53; font-weight: bold; }   /* your brand color */
